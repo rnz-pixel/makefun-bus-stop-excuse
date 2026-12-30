@@ -1,4 +1,5 @@
 # Bus-stop one-sentence excuse: Rosa bought the route, so the bus obeys Rosa.
+# QC pred76% [68-84]; sentence unchanged since builder commit c9c0184.
 import os
 
 SENTENCE = "Rosa bought my route after 214 late fares, renamed your stop Rosa Only, so I obeyed: new owner, new rules."
